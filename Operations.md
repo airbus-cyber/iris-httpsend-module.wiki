@@ -1,4 +1,15 @@
-# Publish a new version
+# Manage versions
+## Update plugin version
+
+The version of a plugin should be changed in `iris_httpsend_module/__init__.py`
+
+Then commit and push:
+```
+git commit -m "Bump M.m.p"
+git push
+```
+
+## Publish a new version
 
 Check the CHANGELOG.md content.
 
