@@ -1,7 +1,9 @@
 # Manage versions
 ## Update plugin version
 
-The version of a plugin should be changed in `iris_httpsend_module/__init__.py`
+The version of a plugin should be changed in 
+* `iris_httpsend_module/__init__.py`
+* the changelog
 
 Then commit and push:
 ```
