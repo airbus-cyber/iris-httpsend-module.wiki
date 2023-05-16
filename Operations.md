@@ -22,3 +22,8 @@ git tag -s $VERSION -m "Release $VERSION"
 git push origin --tags
 ```
 If everything goes well, the release will be automatically built and released in github.
+
+# Manage dependencies
+## Update DFIR-IRIS version
+* change the version in .github/workflows/ci.yml
+* update the CHANGELOG
