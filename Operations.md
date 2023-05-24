@@ -7,7 +7,8 @@ The version of a plugin should be changed in
 
 Then commit and push:
 ```
-git commit -m "Bump M.m.p"
+VERSION=$(python setup.py --version) && echo $VERSION
+git commit -m "Bump $VERSION"
 git push
 ```
 
