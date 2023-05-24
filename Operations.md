@@ -27,3 +27,7 @@ If everything goes well, the release will be automatically built and released in
 ## Update DFIR-IRIS version
 * change the version in .github/workflows/ci.yml
 * update the CHANGELOG
+* review and remove or update patches if any
+* apply the remaining patches and build the application
+* launch the application and log in
+* execute tests locally and update them if necessary
