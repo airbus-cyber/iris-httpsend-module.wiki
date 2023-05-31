@@ -32,3 +32,11 @@ If everything goes well, the release will be automatically built and released in
 * apply the remaining patches and build the application
 * launch the application and log in
 * execute tests locally and update them if necessary
+
+# Create patches
+
+Patches of DFIR-IRIS can be put in the `./patches` directory. They will be applied during the build.
+To produce the patches, use the `git diff` command. For instance, if you are on a branch of a fork of DFIR-IRIS:
+```
+git diff master.. > ${PATCH_NAME}.patch
+```
