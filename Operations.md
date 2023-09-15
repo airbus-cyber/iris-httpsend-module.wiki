@@ -32,6 +32,10 @@ If everything goes well, the release will be automatically built and released in
 * apply the remaining patches and build the application
 * launch the application and log in
 * execute tests locally and update them if necessary
+```
+git commit -m "Updated DFIR-IRIS to <DIFIR_IRIS_VERSION>"
+git push
+```
 
 # Create patches
 
