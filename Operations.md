@@ -44,3 +44,10 @@ To produce the patches, use the `git diff` command. For instance, if you are on 
 ```
 git diff master.. > ${PATCH_NAME}.patch
 ```
+
+# Rewrite history
+
+To rewrite history from a given commit (included):
+```
+git rebase --interactive ${COMMIT_NUMBER}~
+```
